@@ -1,0 +1,46 @@
+# PrestaShop cache and generated files
+var/cache/
+var/logs/
+var/sessions/
+
+# Uploaded content
+img/p/
+img/c/
+img/m/
+img/su/
+img/st/
+img/tmp/
+upload/
+download/
+
+# Configuration with credentials
+app/config/parameters.php
+
+# Vendor dependencies
+vendor/
+
+# Node modules
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Backups
+*.sql
+*.sql.gz
+*.tar.gz
+*.zip
+
+# Environment variables
+.env
+
+# Softaculous
+cgi-bin/
+
+# Error logs
+error_log

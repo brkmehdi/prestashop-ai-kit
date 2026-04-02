@@ -1,0 +1,21 @@
+# SSH config for PrestaShop server access
+# Copy this to ~/.ssh/config and replace placeholders
+
+Host prestashop
+    HostName YOUR_HOSTNAME
+    User YOUR_USERNAME
+    Port 22
+    IdentityFile ~/.ssh/id_rsa
+    ServerAliveInterval 60
+    ServerAliveCountMax 3
+
+# MySQL tunnel alias (use: ssh prestashop-tunnel)
+Host prestashop-tunnel
+    HostName YOUR_HOSTNAME
+    User YOUR_USERNAME
+    Port 22
+    IdentityFile ~/.ssh/id_rsa
+    LocalForward 3307 127.0.0.1:3306
+    ServerAliveInterval 60
+    ServerAliveCountMax 3
+    # Run with: ssh -N prestashop-tunnel
